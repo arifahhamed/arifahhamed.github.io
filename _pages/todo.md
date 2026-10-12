@@ -21,6 +21,8 @@ redirect_from:
 
 # todo list
 To-do list for the [repo browser](/resources/explore-my-repos/):
+- [ ] Prune unused & unnecessary files from local static
+- [x] Replace static repo on GitHub with local files via cftunnels
 - [x] Alternative to `jsmediatags` as it does not return lyrics for _.flac_ files
 	- Found `music-metadata`
 - [ ] Faster audio loading
