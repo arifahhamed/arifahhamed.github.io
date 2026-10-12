@@ -1,5 +1,5 @@
 ---
-title: "Reviews"
+title: "reviews"
 permalink: /blogs/reviews
 layout: default
 redirect_from: 

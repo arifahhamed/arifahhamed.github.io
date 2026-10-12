@@ -1,5 +1,5 @@
 ---
-title: "Needlework"
+title: "needlework"
 permalink: /blogs/needlework
 redirect_from:
  - /blogs/needlework/

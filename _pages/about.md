@@ -1,5 +1,5 @@
 ---
-title: About me
+title: about me
 layout: default
 permalink: /about
 redirect_from:
@@ -7,11 +7,10 @@ redirect_from:
 about: true
 ---
 
-# About me 
+# about me 
 
-not much. got a dip in it, gonna get a bach in eee in 2027. anyway-
-
-i'm already employed, it's aight.
+i'm currently employed, also doin' a part-time degree in eee.
 
 on my spare time, i've been writing stories and practicing drawing.
 
+besides that, <span title="as of oct 12, 2026">my current interests</span> are in electronics, speech therapy, and decomps.

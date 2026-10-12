@@ -1,5 +1,5 @@
 ---
-title: "Maintenance"
+title: "maintenance"
 permalink: /maintenance
 redirect_from:
  - /maintanance

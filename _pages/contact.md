@@ -1,10 +1,10 @@
 ---
-title: "Contact"
+title: "contact"
 permalink: /contact
 redirect_from:
  - /contact/
 ---
 
-# you want to contact me?
+# contact
 
 don't
