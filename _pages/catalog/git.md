@@ -45,9 +45,9 @@ Something that helps is using `gh auth login`, though more or less, the GitHub C
 <hr>
 
 ## git clone 
-To start of, let's use a repository that you own. In this demo, I will be using an old repo, <a href="https://github.com/arialhamed/files-000">https://github.com/arialhamed/files-000</a>. Now, in your terminal, it's best to change your current working directory to one where files would move frequently, like Downloads or Documents. Next, your first git command is `git clone`, as shown below:
+To start of, let's use a repository that you own. In this demo, I will be using an old repo, <a href="https://github.com/arifahhamed/files-000">https://github.com/arifahhamed/files-000</a>. Now, in your terminal, it's best to change your current working directory to one where files would move frequently, like Downloads or Documents. Next, your first git command is `git clone`, as shown below:
 ``` bash
-~$ git clone https://github.com/arialhamed/files-000
+~$ git clone https://github.com/arifahhamed/files-000
 Cloning into 'files-000'...
 remote: Enumerating objects: 3, done.
 remote: Counting objects: 100% (3/3), done.
@@ -115,7 +115,7 @@ Delta compression using up to 4 threads
 Compressing objects: 100% (2/2), done.
 Writing objects: 100% (3/3), 312 bytes | 156.00 KiB/s, done.
 Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
-To https://github.com/arialhamed/files-000
+To https://github.com/arifahhamed/files-000
    57e8612..1c5c92d  head -> main
 branch 'main' set up to track 'origin/main'.
 
@@ -123,6 +123,6 @@ branch 'main' set up to track 'origin/main'.
 
 Now if you check your remote repository, it would show the latest commit pushed, as shown below in the screenshot:
 
-<img src="https://cdn.arialhamed.com/images/git-pushed.jpg" class="w-100">
+<img src="https://cdn.arifah.net/images/git-pushed.jpg" class="w-100">
 
 _&lt;more details will come later&gt;_

@@ -3,7 +3,7 @@ title: "home"
 layout: default
 permalink: /
 # redirect_to:
-#  - https://homepage.arialhamed.com
+#  - https://homepage.arifah.net
 ---
 
 <br>
@@ -24,7 +24,7 @@ take some time to chill around here idk lol.
 let working_seconds=0;
 continuum_status_check=()=>{
 	if(gId("check_status").checked){
-		fetch("https://api.github.com/repos/arialhamed/arialhamed.github.io/actions/runs?per_page=1", {headers: {Accept: `application/vnd.github.raw+json`}})
+		fetch("https://api.github.com/repos/arifahhamed/arifahhamed.github.io/actions/runs?per_page=1", {headers: {Accept: `application/vnd.github.raw+json`}})
 		.then(r=>r.json())
 		.then(j=>{
 			elapsed_seconds = Math.floor((new Date() - new Date(j.workflow_runs[0].created_at)) / 1000);

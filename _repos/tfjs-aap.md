@@ -1,6 +1,6 @@
 ---
 title: "AAP tfjs"
 layout: none
-link: https://github.com/arialhamed/tfjs-aap
+link: https://github.com/arifahhamed/tfjs-aap
 ---
 

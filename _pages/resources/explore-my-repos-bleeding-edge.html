@@ -1,5 +1,5 @@
 ---
-title: "Arial's repository explorer"
+title: "arifah's repository explorer"
 permalink: /resources/explore-my-repos-bleeding-edge/
 redirect_from:
  - /edge
@@ -292,7 +292,7 @@ body:has(#fd-title,#commit-backdrop){overflow-y:hidden/*Disable the main scroll 
 	font-size:150%;
 	padding:0 1em;
 	flex:1;
-	background-image:url('https://cdn.arialhamed.com/images/spinner.gif');
+	background-image:url('https://cdn.arifah.net/images/spinner.gif');
 	background-size:auto 100%;
 	background-repeat:no-repeat;
 	background-position:center center;
@@ -541,7 +541,7 @@ let mediaArrayRandom=[];
 let mediaArrayLocation='';
 let busRoute=[];
 let browsingCurrentRepo='';
-let ghusr='arialhamed';
+let ghusr='arifahhamed';
 let intervalsDict={};
 
 // The following will read each file or content (or repos) and display into the explore-content element
@@ -879,7 +879,7 @@ const showFile=async(inUrl)=>{
 	}else if(extS.some(v=>thisFile.name.toLowerCase().endsWith(v))){// Audio
 		fileDisplay.insertAdjacentHTML('beforeend',`
 		<div id="fd-audio-1">
-			<!-- img id="fd-audio-thumbnail" src="https://cdn.arialhamed.com/images/spinner.gif" -->
+			<!-- img id="fd-audio-thumbnail" src="https://cdn.arifah.net/images/spinner.gif" -->
 			<div id="fd-audio-lyrics"></div>
 		</div>
 		<div id="fd-audio-2">
@@ -1270,7 +1270,7 @@ gId('select-branch').onchange=e=>{
 	window.location.href = `#${browsingTree.pop()}`
 }
 const searchContents=()=>{document.querySelectorAll('.explore-cell').forEach(function(a){a.style.display=(a.getAttribute('data-path').toLowerCase().includes(gId('search-input').value.toLowerCase()))?'':'none'})}
-const github_signin=()=>{localStorage.setItem('github_login_last_page',window.location.href);window.location.href='https://github.com/login/oauth/authorize?client_id=Iv23liaWNIqsLBdsPiAY&redirect_uri=https://arialhamed.com/github/callback'}
+const github_signin=()=>{localStorage.setItem('github_login_last_page',window.location.href);window.location.href='https://github.com/login/oauth/authorize?client_id=Iv23liaWNIqsLBdsPiAY&redirect_uri=https://arifah.net/github/callback'}
 const github_logout=()=>{localStorage.removeItem('github_token');window.location.reload()}
 
 // Browsing controls

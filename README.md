@@ -1,3 +1,3 @@
-# arialhamed.com
+# arifah.net
 
 ari's monochrome asylum

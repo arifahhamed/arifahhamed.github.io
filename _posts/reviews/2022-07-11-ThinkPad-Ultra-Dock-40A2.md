@@ -38,14 +38,14 @@ The Ultra Dock is compatible with the following ThinkPad models:
 
 <div class="container">
     <div class="row row-cols-2">
-        <img src="https://cdn.arialhamed.com/images/blogs/reviews/ThinkPad-Ultra-Dock-40A2-01.jpeg">
-        <img src="https://cdn.arialhamed.com/images/blogs/reviews/ThinkPad-Ultra-Dock-40A2-02.jpeg">
+        <img src="https://cdn.arifah.net/images/blogs/reviews/ThinkPad-Ultra-Dock-40A2-01.jpeg">
+        <img src="https://cdn.arifah.net/images/blogs/reviews/ThinkPad-Ultra-Dock-40A2-02.jpeg">
     </div>
 </div>
 
 Interesting information:
 - <a href="https://www.thinkwiki.org/wiki/ThinkPad_Ultra_Dock">ThinkWiki</a>
-- [Setup poster (May 2016)](https://cdn.arialhamed.com/pdf/tp_ultra_dock_sp40a02135.pdf).
+- [Setup poster (May 2016)](https://cdn.arifah.net/pdf/tp_ultra_dock_sp40a02135.pdf).
 
 <br><br><br><hr>
 MSRP: _varying prices everywhere_<br>

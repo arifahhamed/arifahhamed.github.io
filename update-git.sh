@@ -2,7 +2,7 @@
 
 if [ $(find `pwd` -type f -size +100M ! -path '*/.git/*' | wc -l) -eq 0 ]; then
 	dt=$(date '+%d-%b-%Y %H:%M:%S');
-	echo "creating commit on \"$dt\" in arialhamed.github.io"
+	echo "creating commit on \"$dt\" in arifahhamed.github.io"
 	ms=""
 	if [ -n "$1" ]; then
 	   	ms=": $1"

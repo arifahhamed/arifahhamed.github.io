@@ -13,7 +13,7 @@ redirect_from:
 ---
 
 <figure style="text-align:center;">
-     <img src="https://cdn.arialhamed.com/images/catalog/debian.svg" style="width:50%;">
+     <img src="https://cdn.arifah.net/images/catalog/debian.svg" style="width:50%;">
      <figcaption style="margin-top:1rem;"><i>Source: <a href="https://commons.wikimedia.org/wiki/File:Debian-OpenLogo.svg">Wikimedia Commons</a> and modified with <a href="https://inkscape.org/">Inkscape</a></i></figcaption>
 </figure>
 
@@ -68,10 +68,10 @@ XDG_DESKTOP_DIR="$HOME/Desktop"
 XDG_DOWNLOAD_DIR="$HOME/Downloads"
 XDG_TEMPLATES_DIR="$HOME/Templates"
 XDG_PUBLICSHARE_DIR="$HOME/Public"
-XDG_DOCUMENTS_DIR="/media/arial/Home Volume/Documents"
-XDG_MUSIC_DIR="/media/arial/Home Volume/Music"
-XDG_PICTURES_DIR="/media/arial/Home Volume/Pictures"
-XDG_VIDEOS_DIR="/media/arial/Home Volume/Videos"
+XDG_DOCUMENTS_DIR="/media/thinkpad/Home Volume/Documents"
+XDG_MUSIC_DIR="/media/thinkpad/Home Volume/Music"
+XDG_PICTURES_DIR="/media/thinkpad/Home Volume/Pictures"
+XDG_VIDEOS_DIR="/media/thinkpad/Home Volume/Videos"
 ```
 
 1. Remap GTK bookmarks  
@@ -81,19 +81,19 @@ nano cat ~/.config/gtk-3.0/bookmarks
 ```
 The following is what I see:
 ``` bash
-file:///home/arial/Documents
-file:///home/arial/Music
-file:///home/arial/Pictures
-file:///home/arial/Videos
-file:///home/arial/Downloads
+file:///home/thinkpad/Documents
+file:///home/thinkpad/Music
+file:///home/thinkpad/Pictures
+file:///home/thinkpad/Videos
+file:///home/thinkpad/Downloads
 ```
 Even though there are no duplicates, you should still make it so that it matches what you typed in `~/.config/user-dirs.dirs`
 ``` bash
-file:///media/arial/Home%20Volume/Documents
-file:///media/arial/Home%20Volume/Music
-file:///media/arial/Home%20Volume/Pictures
-file:///media/arial/Home%20Volume/Videos
-file:///home/arial/Downloads
+file:///media/thinkpad/Home%20Volume/Documents
+file:///media/thinkpad/Home%20Volume/Music
+file:///media/thinkpad/Home%20Volume/Pictures
+file:///media/thinkpad/Home%20Volume/Videos
+file:///home/thinkpad/Downloads
 ```
 Except Downloads, now my select directories link to my external HDD.
 
@@ -106,7 +106,7 @@ Note: This does not "kill all" nautilus, as the nautilus is an endangered specie
 
 Oh yeah, even with all this, I'd just prefer to delete the existing home folders and us `ln`:
 ``` bash
-ln -s "/media/arial/Home Volume/Documents" Documents
+ln -s "/media/thinkpad/Home Volume/Documents" Documents
 ```
 Then you don't need to handle all that I mentioned up there, unless your HDD enclosure uses a JMicron controller (and it indubitably sucks) in which either way I have a different guide for that _coming soon_!
 
@@ -117,7 +117,7 @@ Also, Gnome.. just kinda sucks. I stuck with it for a long while because of Dash
 ## Samba
 
 <figure style="text-align:center;">
-     <img src="https://cdn.arialhamed.com/images/catalog/samba.svg" style="width:50%;">
+     <img src="https://cdn.arifah.net/images/catalog/samba.svg" style="width:50%;">
      <figcaption style="margin-top:1rem;"><i>Source: <a href="https://commons.wikimedia.org/wiki/File:Logo_Samba_Software.svg">Wikimedia Commons</a><br><sub>(i had no idea there was a logo for this until April 2025)</sub></i></figcaption>
 </figure>
 
@@ -195,7 +195,7 @@ Right-click on ESO in your library, select "**Properties**". You should see fiel
 PROTON_SET_GAME_DRIVE=1 %command%
 ```
 This will enable ESO to see that there is more than 20GB of available space that Proton allocates by default.  
-Next, navigate to "**Compatibility**", check "**Force the use of a specific Steam Play compatibility tool**", then select "**Proton 9.0-4**". For some reason, this version is the only one working (not Hotfix or Experimental) <video muted loop autoplay nocontrols><source src="https://github.com/arialhamed/static/raw/refs/heads/main/video/catalog/debian-eso-steam-config.webm" type="video/webm">Your browser does not support the video tag.</video>
+Next, navigate to "**Compatibility**", check "**Force the use of a specific Steam Play compatibility tool**", then select "**Proton 9.0-4**". For some reason, this version is the only one working (not Hotfix or Experimental) <video muted loop autoplay nocontrols><source src="https://github.com/arifahhamed/static/raw/refs/heads/main/video/catalog/debian-eso-steam-config.webm" type="video/webm">Your browser does not support the video tag.</video>
 1. Installing Minion  
 Thanks to Reddit user [enigmatic_bread](https://www.reddit.com/r/elderscrollsonline/comments/13jzw2o/for_steam_deck_and_linux_users_minion_in_a_flatpak/), ESO & WOW players on Linux (including Steam Deck) now have Minion on Flatpak!:
 ``` bash

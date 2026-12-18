@@ -69,7 +69,7 @@ As of <timestamp>21 May 2022</timestamp>, I was able to hold close to this metho
 There are a few ways to put a .pdf file for display, just with HTML, but honestly, using Google's Document Viewer in embed is the best, as show below
 
 ``` html
-<iframe src="https://docs.google.com/viewer?embedded=true&url=http%3A%2F%2Farialhamed.com%2Fstatic%2Fpdf%2Fresume-2022-05-21.pdf" frameborder="no" style="position: relative; min-width: 100%; height: 800px; margin: 0 auto;"></iframe>
+<iframe src="https://docs.google.com/viewer?embedded=true&url=http%3A%2F%2Farifah.net%2Fstatic%2Fpdf%2Fresume-2022-05-21.pdf" frameborder="no" style="position: relative; min-width: 100%; height: 800px; margin: 0 auto;"></iframe>
 ```
 
 From where the `iframe` is, the .pdf will appear, displaying the first page. Notice how you **don't need to upload the file to your google docs**, you don't even need to have a Google account here (though more or less I would be suprised if you didn't have one or two). In this example, I uploaded my resume, which is a pdf, to a directory under my website. However, notice how link appears as in the `src` attribute's value. Where a `/` is, you may find a `%2F` instead. Just look up html escape codes to replace the symbols that cannot appear in a directory, like a slash or a colon, a few other things too. 
@@ -87,7 +87,7 @@ You can look at many websites that has a small footer, including this one, that 
 <div id="footer-wrap" class="outer">
     <footer class="inner" style="text-align: center">
         <p style="float: left;">
-            © 2022 by Arial Hamed
+            © 2022 by arifah hamed
         </p>
         <p style="float: right;">
             <a href="/dmca">DMCA</a> - <a href="/privacy-policy">Privacy Policy</a> - <a href="/contact">Contact</a>

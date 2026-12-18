@@ -56,7 +56,7 @@
 						}
 						document.addEventListener("keydown",function(e){switch(e.key){case"ArrowLeft":window.open("{{previous_post.url}}","_self");break;case"ArrowRight":window.open("{{next_post.url}}","_self")}});
 						async function getLatestUpdateDate (){
-							const response = await fetch("https://api.github.com/repos/arialhamed/arialhamed.github.io/commits?path=_posts%2Fblogs%2Freviews%2F2018-07-21-ThinkPad-X250.md&page=1&per_page=1");
+							const response = await fetch("https://api.github.com/repos/arifahhamed/arifahhamed.github.io/commits?path=_posts%2Fblogs%2Freviews%2F2018-07-21-ThinkPad-X250.md&page=1&per_page=1");
 							console.log("{{ page.url }}");
 							const all = await response.json();
 							const thisFile = all[0]["commit"]["committer"]["date"];
@@ -92,7 +92,7 @@
 			
 			<h1>{{ page.title }}</h1>
 
-			<img src="https://cdn.arialhamed.com/images{{ page.url }}.jpeg" onerror="this.src='https://cdn.arialhamed.com/images/missing.jpeg'" style="width:100%;">
+			<img src="https://cdn.arifah.net/images{{ page.url }}.jpeg" onerror="this.src='https://cdn.arifah.net/images/missing.jpeg'" style="width:100%;">
 
 			<!-- <span class="timestamp" id="timestamp" style="text-align:center;width:100%;"></span> -->
 

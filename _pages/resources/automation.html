@@ -38,7 +38,7 @@ prism: true
 listResults();
 async function listResults(){
 	let intakeText = "";
-	const response = await fetch("https://api.github.com/repos/arialhamed/convenience/contents/");
+	const response = await fetch("https://api.github.com/repos/arifahhamed/convenience/contents/");
 	const all = await response.json();
 	const allSecondLayer = all.filter(object => {
 		return object["type"] == "dir";

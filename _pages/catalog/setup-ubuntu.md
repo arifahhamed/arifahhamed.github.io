@@ -9,7 +9,7 @@ redirect_from:
 ---
 
 <figure style="text-align:center;">
-     <img src="https://cdn.arialhamed.com/images/catalog/ubuntu.svg" style="width:50%;">
+     <img src="https://cdn.arifah.net/images/catalog/ubuntu.svg" style="width:50%;">
      <figcaption style="margin-top:1rem;"><i>Source: <a href="https://commons.wikimedia.org/wiki/File:Ubuntu-logo-2022.svg">Wikimedia Commons</a> and modified with <a href="https://inkscape.org/">Inkscape</a></i></figcaption>
 </figure>
 
@@ -64,7 +64,7 @@ sudo grep psk= /etc/NetworkManager/system-connections/*
 ``` bash
 ~$ loginctl
 SESSION  UID USER      SEAT  TTY
-     c2 1000 arialhamed seat0    
+     c2 1000 thinkpad seat0    
 
 1 sessions listed.
 ~$ loginctl show-session c2 -p Type
@@ -125,7 +125,7 @@ sudo chown -R $USER: $HOME
 Just to put it here, say for example, my _APKs_ folder in my removable storage is locked for whatever reason. I just replaced `$HOME` with the exact location of the folder.
 
 ``` bash
-sudo chown -R $USER: /media/arialhamed/080D1CF03C033DFF/APKs
+sudo chown -R $USER: /media/thinkpad/080D1CF03C033DFF/APKs
 ```
 
 <br><br><br>
@@ -148,7 +148,7 @@ export PROMPT_COMMAND="echo -n \[\$(date +%H:%M:%S)\]\ "
 it's good to leave your own comment in as well telling future you what it is. Next, _save_ and _exit_. Close and open console, and you should see something like this:
 
 ``` bash
-[23:40:09] arialhamed@C640:~$
+[23:40:09] thinkpad@C640:~$
 ```
 
 yup, i typed this tip on 11:40pm.
@@ -238,7 +238,7 @@ Well, if you want to show off to your friends that you're doing something else t
 1. Install <a href="https://marketplace.visualstudio.com/items?itemName=LeonardSSH.vscord">Discord Rich Presence</a> (not sure if other extensions work, maybe they can) in Visual Studio Code (i think any latest stable of vscode works, i know snap installed Visual Studio Code works). Restart Visual Studio Code if necessary.
 1. ding! it should work. it worked for me, though i'm not sure if it works for everyone.
 
-<img src="https://cdn.arialhamed.com/images/catalog/ubuntu-discord.png" width="100%">
+<img src="https://cdn.arifah.net/images/catalog/ubuntu-discord.png" width="100%">
 
 
 Source: <a href="https://github.com/iCrawl/discord-vscode/issues/77">Discord Rich Presence's GitHub Issues</a>
@@ -301,7 +301,7 @@ Source: [ItsFOSS](https://itsfoss.com/long-shutdown-linux/)
 
 the following are just **my** own commands that i run before taking a nap or have lunch after fresh installing a new ubuntu installation. It just downloads a pre-made shell script and runs it.
 ``` properties
-curl -s -L https://github.com/arialhamed/convenience/raw/main/repeatables/setup.sh | bash
+curl -s -L https://github.com/arifahhamed/convenience/raw/main/repeatables/setup.sh | bash
 ```
 
 note for ari: the command above is configured for Kubuntu, where certain packages already exist as it's own version that belongs in KDE, such as _KDE Partition Manager_ that is the KDE version for _GParted_. This is also configured for if you're dual-booting with Windows, which would allow you to run Visual Studio instead of MonoDevelop.

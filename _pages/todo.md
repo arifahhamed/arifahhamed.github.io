@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /todo
-title: "arial's to-do list"
+title: "arifah's to-do list"
 redirect_from: 
  - /todo/
  - /to-do
@@ -48,12 +48,12 @@ to-do list for the [repo browser](/resources/explore-my-repos/):
 - [x] File downloading via blob (both authenticated & non-authenticated browsers)
 	- [ ] I may need to add some indicator that the download is happening, but not's a priority
 - [x] Private repository indicator
-	- [9d2a80102ab81e8cfbd8409235be4af6e4eccea8](https://github.com/arialhamed/arialhamed.github.io/commit/9d2a80102ab81e8cfbd8409235be4af6e4eccea8)
+	- [9d2a80102ab81e8cfbd8409235be4af6e4eccea8](https://github.com/arifahhamed/arifahhamed.github.io/commit/9d2a80102ab81e8cfbd8409235be4af6e4eccea8)
 - [x] Further optimize the kick-off, seems a bit repetitive at some parts now that i'm using /content on the base root
-	- [89ff17f4082cf7d872ba47abc8fc9cb67a23fbf7](https://github.com/arialhamed/arialhamed.github.io/commit/89ff17f4082cf7d872ba47abc8fc9cb67a23fbf7)
-	- [1be5948e00ea4d0c01180de546ba821a08f3a71e](https://github.com/arialhamed/arialhamed.github.io/commit/1be5948e00ea4d0c01180de546ba821a08f3a71e)
+	- [89ff17f4082cf7d872ba47abc8fc9cb67a23fbf7](https://github.com/arifahhamed/arifahhamed.github.io/commit/89ff17f4082cf7d872ba47abc8fc9cb67a23fbf7)
+	- [1be5948e00ea4d0c01180de546ba821a08f3a71e](https://github.com/arifahhamed/arifahhamed.github.io/commit/1be5948e00ea4d0c01180de546ba821a08f3a71e)
 - [x] Remove the classes from all SVGs in a separate commit
-	- [8175ede6e2ab1b8a9da204bd62a52bb8b9cfd4ba](https://github.com/arialhamed/arialhamed.github.io/commit/8175ede6e2ab1b8a9da204bd62a52bb8b9cfd4ba)
+	- [8175ede6e2ab1b8a9da204bd62a52bb8b9cfd4ba](https://github.com/arifahhamed/arifahhamed.github.io/commit/8175ede6e2ab1b8a9da204bd62a52bb8b9cfd4ba)
 - [x] Move todo list to some other place
 - [x] Consider if I should leave links to commits in this todo, cuz that won't accumulate to an ungodly long todo list /s
 	- Maybe I should, as like a trace to make a large W3Schools-esque guide on JavaScript, especially the parts where I couldn't find a straightforward answer online

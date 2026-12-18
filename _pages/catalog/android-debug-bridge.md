@@ -93,8 +93,8 @@ There are many uses to `adb shell`, but i've used `adb shell` to primarily ident
 
 My own app: 
 ``` bash 
-~$ adb shell pm path com.arialhamed.albus
-package:/data/app/~~Csp-EsZddaHFDHOLpuzSiw==/com.arialhamed.albus-nwluTCiu_4zV2HznTGtlFQ==/base.apk
+~$ adb shell pm path com.arifahhamed.albus
+package:/data/app/~~Csp-EsZddaHFDHOLpuzSiw==/com.arifahhamed.albus-nwluTCiu_4zV2HznTGtlFQ==/base.apk
 ```
 
 RAR app: 
@@ -114,8 +114,8 @@ Besides the base.apk, there are other APKs or files that could be present. This 
 
 This command is used to simply copy from your android device to your computer.
 ``` bash
-~$ adb pull /data/app/~~Csp-EsZddaHFDHOLpuzSiw==/com.arialhamed.albus-nwluTCiu_4zV2HznTGtlFQ==/base.apk
-/data/app/~~Csp-EsZddaHFDHOLpuzSiw==/com.arialhamed.albus-nwlu... 1 file pulled, 0 skipped. 3.3 MB/s (5269281 bytes in 1.501s)
+~$ adb pull /data/app/~~Csp-EsZddaHFDHOLpuzSiw==/com.arifahhamed.albus-nwluTCiu_4zV2HznTGtlFQ==/base.apk
+/data/app/~~Csp-EsZddaHFDHOLpuzSiw==/com.arifahhamed.albus-nwlu... 1 file pulled, 0 skipped. 3.3 MB/s (5269281 bytes in 1.501s)
 ```
 As show above, adb will actually show progress if the APK or OBB is large, and it willl save the file to the current working directory. For getting files that are accessible via the built-in file manager, just mention `sdcard` instead.
 ``` bash
